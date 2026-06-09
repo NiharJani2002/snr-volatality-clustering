@@ -150,7 +150,9 @@ The magnitude depends on how persistent volatility is. For hedge fund data (the 
 
 ## Citation
 
-If you use this code, cite the original paper:
+If you use this code, please cite both the original paper and this repository.
+
+**Original paper** (all theoretical results belong to these authors):
 
 ```
 López de Prado, M., Porcu, E., Zoonekynd, V., & Engle, R. F. (2026).
@@ -158,10 +160,22 @@ Signal-to-Noise Ratio Inference under Volatility Clustering and Heavy Tails.
 SSRN Working Paper 6568702.
 ```
 
+**This code** (reproduction + E1 HAC extension):
+
+```
+Jani, N. M. (2026).
+SNR Inference under Volatility Clustering and Heavy Tails:
+Reproduction and HAC Extension.
+GitHub: https://github.com/NiharJani2002/snr-volatality-clustering
+Contact: niharmaheshjani@gmail.com
+```
+
 ---
 
 ## Disclaimer
 
-This is an **independent contribution** by Nihar Mahesh Jani. The reproduction and extension are my own work. The theoretical results, proofs, and original ideas belong entirely to the paper's authors. Use this code at your own risk — it is provided for educational and research purposes only, without warranty of any kind.
+This is an **independent contribution** by Nihar Mahesh Jani. The reproduction and extension are my own work. The theoretical results, proofs, and original ideas belong entirely to the paper's authors — López de Prado, Porcu, Zoonekynd, and Engle. Use this code at your own risk — it is provided for educational and research purposes only, without warranty of any kind.
 
+**Author:** Nihar Mahesh Jani
 **Contact:** niharmaheshjani@gmail.com
+**Repo:** https://github.com/NiharJani2002/snr-volatality-clustering
