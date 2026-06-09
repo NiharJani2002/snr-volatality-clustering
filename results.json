@@ -1,0 +1,32 @@
+{
+  "paper": {
+    "V_paper": 1.0127,
+    "V_iid": 1.00014,
+    "true_sr": 0.016667,
+    "phi": 0.9400000000000001,
+    "diag": 0.0319
+  },
+  "experiment": [
+    {
+      "DGP": "GARCH (correct)",
+      "Cover_Paper%": 93.7,
+      "Cover_HAC%": 93.2,
+      "Width_Paper": 0.13947,
+      "Width_HAC": 0.13763,
+      "Width_ratio(H/P)": 0.9868,
+      "HAC_narrower": true
+    },
+    {
+      "DGP": "EGARCH (mispecified)",
+      "Cover_Paper%": 93.7,
+      "Cover_HAC%": 93.0,
+      "Width_Paper": 0.13947,
+      "Width_HAC": 0.13706,
+      "Width_ratio(H/P)": 0.9827,
+      "HAC_narrower": true
+    }
+  ],
+  "verdict": {
+    "E1_HAC_narrower_in_all_DGPs": true
+  }
+}
